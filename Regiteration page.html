@@ -1,0 +1,106 @@
+<html>
+<head>
+    <title>Registration Page</title>
+    <style>
+    body{
+      background:linear-gradient(to right,#e8f5e9,#c8e6c9);
+      font-family: Arial;
+      text-align: center;
+      background-image: url("onion.jpg.png");
+      background-size:cover;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+      
+    }
+    .login{
+       background-color: white;
+      width: 350px;
+      margin: 25px auto;
+      padding: 30px;
+      border-radius: 15px;
+    }
+   h1 {
+  color: darkgreen;
+  text-shadow: 0 2px 6px rgba(255, 255, 255, 0.95), 0 1px 2px rgba(0, 0, 0, 0.25);
+}p{
+      color: gray;
+    }
+    input{
+      width: 90%;
+      padding :12px;
+      border: 1px solid lightgray;
+       border-radius: 5px;
+
+    }button{
+      background: darkgreen;
+      color: white;
+      padding: 12px 24px;
+      border-radius: 15px;
+      border:none;
+      margin:0 10px 0 10px;
+    }
+  </style>
+</head>
+
+<body>
+
+    <h1>ONION GRADER🧅</h1>
+
+    <br>
+
+           
+      <div class="login">
+             <h2>Create New Account</h2>
+            <p style="color: rgb(231, 21, 21); font-size: larger;">Inspector Registration</p>
+        <form action="login page.html">
+    <table align="center;">
+
+        <tr>
+            <td><b>Full Name:</b></td>
+            <td><input type="text" placeholder="Enter Your Name" required></td>
+        </tr>
+        <tr>
+            <td><b>Username:</b></td>
+            <td><input type="text" placeholder="Set Username" required pattern="[^ ]+" title="Invalid Username space not allowed"></td>
+        </tr>
+        <tr>
+            <td><b>Phone Number:</b></td>
+            <td><input type="text" placeholder="Enter Phone Number" required pattern="[0-9]{10}" maxlength="10" title="Invalid Phone Number"></td>
+        </tr>
+        <tr>
+            <td><b>Email:</b></td>
+           <td><input type="email" placeholder="Enter Email" required title="Invalid Email"></td>
+         </tr>
+          <tr>
+            <td><B>PCSC Code:</B></td>
+            <td><input type="text" placeholder="Enter Your Code" required pattern="[^ ]+"></td>
+        </tr>
+         <tr>
+            <td><b>Postal Code:</b></td>
+            <td><input type="text" placeholder="Enter Postal Code" required  pattern="[0-9]{6}" maxlength="6" title="Invalid Postal Code"></td>
+        </tr>
+         <tr>
+        <td><b>Set Password:</b></td>
+        <td><input type="password" placeholder="Enter password" required minlength="5" maxlength="20"></td>
+      </tr>
+       <tr>
+        <td><b>Confirm Password:</b></td>
+        <td><input type="password" placeholder="Confirm password" required minlength="5" maxlength="20"></td>
+      </tr>
+        <tr>
+            <td><b>Procurement Centre:</b></td>
+            <td>
+                <select required>
+                    <option value="">Select Centre</option>
+                    <option>Government Procurement Centre</option>
+                </select>
+            </td>
+        </tr>
+    </table>
+    <br>
+    <button type="submit">Create Account</button>
+</form>
+<a href="login page.html"><button>Back To Login</button></a>
+</div>
+</body>
+</html>
